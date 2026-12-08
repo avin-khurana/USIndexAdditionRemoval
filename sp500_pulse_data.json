@@ -1,5 +1,29 @@
 [
     {
+        "title": "The AES Corporation(NYSE: AES) dropped from S&P 500 Equal Weighted - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "AES"
+        ],
+        "date_announced": "2026-12-02 00:23",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzY5NkY4aTJHM3BnUUJXWUhEaXRSank0Y3pwWlp4ckRNRFR0bEN1MmlYby0xOHBzUnJtZGJoUTJRT0s2bkl3dk9UZjQxQlIxMi1tY3l0ODkza2lvWFRzY1VHS0VlaE84Q19YV3MtZzZlQzJYQmZhb05yR1pIRTVqY0Z6R25ZWktvcm5lc1dKRFhvZmhBYXVnR1E4S3p6bFNpTWVBel9ySTNMWmd6dHR3TGYyWFZEUk5O?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzY5NkY4aTJHM3BnUUJXWUhEaXRSank0Y3pwWlp4ckRNRFR0bEN1MmlYby0xOHBzUnJtZGJoUTJRT0s2bkl3dk9UZjQxQlIxMi1tY3l0ODkza2lvWFRzY1VHS0VlaE84Q19YV3MtZzZlQzJYQmZhb05yR1pIRTVqY0Z6R25ZWktvcm5lc1dKRFhvZmhB",
+        "source": "google_news"
+    },
+    {
+        "title": "Weekly Recap: S&P 500 inclusion and 117% year-to-date share gain - TradingView",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-12-07 11:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd1dLM3QxTGVJRVhHdE0yem1fUHlYVVF1RWNzNHJKTTRfS05fMXREeGlBWGhqZDRRdWY4QVl3Wk1PTm94ZkwwZjdBaENuV01UeVRHTldoNExlZWhYc043UEFvMGVDZ2lIWllYd1Z6cjJkS1ZOYUIwNjZmQUt2bmpwZEdBVlg1MXdGX3FVRUg3cG9hMWxwWEsyR1NIUmxoaFpYR25jM3hxYzJjdlgxNWQ4T1ZHNlAzak9DM1ZPanBqRmIyQQ?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd1dLM3QxTGVJRVhHdE0yem1fUHlYVVF1RWNzNHJKTTRfS05fMXREeGlBWGhqZDRRdWY4QVl3Wk1PTm94ZkwwZjdBaENuV01UeVRHTldoNExlZWhYc043UEFvMGVDZ2lIWllYd1Z6cjJkS1ZOYUIwNjZmQUt2bmpwZEdBVlg1MXdGX3FVRUg3cG9hMWxw",
+        "source": "google_news"
+    },
+    {
         "title": "Cheniere Energy and Roivant Sciences will join the S&P 500 before trading opens on December 21. - Pluang",
         "action": "ADDITION",
         "status": "ANNOUNCED",
