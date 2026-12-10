@@ -1,5 +1,31 @@
 [
     {
+        "title": "DS Smith plc(NYSE: SMDS) dropped from S&P 500 Value - www.marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "SMDS"
+        ],
+        "date_announced": "2026-12-09 00:21",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjZ3SkZXcmZTa0tIUDVQMkxjWTItaE9ZQVExYkRwc3FZaVd3UkgyNjAxX0JCV3RjSnhSbTRBZ3NSRjNxZXg3TFJIVnNlcnYyQkxUanp1N1dLZlUyRG5RcVlPeGRZc0JudG9jc2o5N0g5TGxJSnJveEx0OENNWmVSVmdEcUxWNEl3WERTYkpBZWxvOE1UYklDZGFrcFo1Q2o2cERmMA?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjZ3SkZXcmZTa0tIUDVQMkxjWTItaE9ZQVExYkRwc3FZaVd3UkgyNjAxX0JCV3RjSnhSbTRBZ3NSRjNxZXg3TFJIVnNlcnYyQkxUanp1N1dLZlUyRG5RcVlPeGRZc0JudG9jc2o5N0g5TGxJSnJveEx0OENNWmVSVmdEcUxWNEl3WERTYkpBZWxvOE1U",
+        "source": "google_news"
+    },
+    {
+        "title": "DS Smith plc(NYSE:SMDS) added to S&P 500 Ex-Financials, Real Estate, Utilities and Transportation Index - www.marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "SMDS"
+        ],
+        "date_announced": "2026-12-06 23:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVl6ckNNT0pBT0RvOG1jZzBZZmZRZzMtRV9fZ2o1V01ja210M3dOU21WRTR3UE11WE5MNE84RW03NmZGeVdUeWQ4Skd5aVFhd0pWRHh4X1BTdm9wSlo2OGMxb3BSa3Z3YkFnWml2WUxYUm56a3FjUDlzLVp6N28tYVl4aTJBelBxM1RMQnlJSXotN1NYY0g0bjlqQjdlQ19sa24yXzJvbmdCcnRXVkJVcElTbXVEWXE4YWZXWjFzSFdGd1RKLWZBcDhjam56U3d0RERaenVCWXNCeDZObE9lRGxoV1I?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQVl6ckNNT0pBT0RvOG1jZzBZZmZRZzMtRV9fZ2o1V01ja210M3dOU21WRTR3UE11WE5MNE84RW03NmZGeVdUeWQ4Skd5aVFhd0pWRHh4X1BTdm9wSlo2OGMxb3BSa3Z3YkFnWml2WUxYUm56a3FjUDlzLVp6N28tYVl4aTJBelBxM1RMQnlJSXotN1NY",
+        "source": "google_news"
+    },
+    {
         "title": "SharkNinja, Inc.(NYSE: SN) added to S&P 500 Consumer Discretionary - marketscreener.com",
         "action": "ADDITION",
         "status": "ANNOUNCED",
