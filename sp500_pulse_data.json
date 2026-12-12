@@ -1,5 +1,29 @@
 [
     {
+        "title": "Rocket Companies, Inc.(NYSE: RKT) added to S&P 500 Financials - marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "RKT"
+        ],
+        "date_announced": "2026-12-04 00:24",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalFNVGdLZ1U3V2lKWUZQeFo0SGY0blo4c2ozY2tRTHlVQWFBeVJJdjBDaXhwX0JpNFhuZ2NxbXpLc1pSZmRwNkk5bjNmMkhaSDRlQ3Z1WExGY2JQZWlTU0IxZ1c4RnNicFBCNDFvN1AwZk5GY3B5SFJnZHBfakhDS3JhNWdFRWRZdkxYUTFxeGlNR3RTS0NIejFneWFMLTc1a1pCbGhNckFlN2dvOGVv?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOalFNVGdLZ1U3V2lKWUZQeFo0SGY0blo4c2ozY2tRTHlVQWFBeVJJdjBDaXhwX0JpNFhuZ2NxbXpLc1pSZmRwNkk5bjNmMkhaSDRlQ3Z1WExGY2JQZWlTU0IxZ1c4RnNicFBCNDFvN1AwZk5GY3B5SFJnZHBfakhDS3JhNWdFRWRZdkxYUTFxeGlNR3RT",
+        "source": "google_news"
+    },
+    {
+        "title": "Cheniere\u2019s S&P 500 Entry Highlights Midstream\u2019s Index Gap - ETF Database",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-12-11 18:04",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObVFWTnY2MFZTa01SNHVzS0NMQkpqUkNROFhRaEpWOFRwWjR6SjdGZk05TjlkY0hibzItNDFwQVVjZWNEdjRVbkh3andYQ3BuX19kZEFHUzlxUU1iUHo5ZUY1bHZKckdfQUhibHJqT2Z1WVdWZ09rSDVtU1lWVm9GUW9WN3dma0gtejF4RVBCTy1MWlhnRndKaXpPMy1QUQ?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxObVFWTnY2MFZTa01SNHVzS0NMQkpqUkNROFhRaEpWOFRwWjR6SjdGZk05TjlkY0hibzItNDFwQVVjZWNEdjRVbkh3andYQ3BuX19kZEFHUzlxUU1iUHo5ZUY1bHZKckdfQUhibHJqT2Z1WVdWZ09rSDVtU1lWVm9GUW9WN3dma0gtejF4RVBCTy1MWlhn",
+        "source": "google_news"
+    },
+    {
         "title": "DS Smith plc(NYSE: SMDS) dropped from S&P 500 Value - www.marketscreener.com",
         "action": "REMOVAL",
         "status": "ANNOUNCED",
