@@ -1,5 +1,18 @@
 [
     {
+        "title": "SharkNinja, Inc.(NYSE: SN) added to S&P 500 - www.marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "SN"
+        ],
+        "date_announced": "2026-12-02 00:25",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGxHT3EwbTJneFJCTGdFZ1dEZk1sU0JIN09EUE9BT053MmpTelhraTljOUNObnF1alBwQjI5aUpzWDNYbnhCUklOTjR0bGk4Qk9KZW8zaUx3ZDQtU001X0dRbjV0OXhkV01kMDZtbjJzZjNUdTZGVDB4NDRJMV9CUGZVS283cUNnZm9ISlhSS0RydVllanU4?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGxHT3EwbTJneFJCTGdFZ1dEZk1sU0JIN09EUE9BT053MmpTelhraTljOUNObnF1alBwQjI5aUpzWDNYbnhCUklOTjR0bGk4Qk9KZW8zaUx3ZDQtU001X0dRbjV0OXhkV01kMDZtbjJzZjNUdTZGVDB4NDRJMV9CUGZVS283cUNnZm9ISlhSS0RydVll",
+        "source": "google_news"
+    },
+    {
         "title": "Cheniere\u2019s S&P 500 Entry Highlights Midstream\u2019s Index Gap - ETF Trends",
         "action": "ADDITION",
         "status": "ANNOUNCED",
