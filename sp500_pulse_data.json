@@ -1,5 +1,40 @@
 [
     {
+        "title": "The AES Corporation(NYSE: AES) dropped from S&P 500 Utilities (Industry Group) - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "AES"
+        ],
+        "date_announced": "2026-12-02 00:22",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeTJGeHdYRHNtTVJNMnMxRTNUQ0I2dFRrUjRXM0cyMWlRZWluWjZMR0ZpLW50aTZfcFRLOEU5SlVLc2FFa0hHSGwzRlZfeWRJYTM4Y2tWLTFuNXljalFMSERfZDJ3LXlTZFRjb0tLbXpFVjRYcUJxOFZXaE5sVTZtOGFsaDFSRERrTVFjSERCb1kzVU1aQ3dXTS1UY2xaa3pTM2Vya1NDbUlxcXQ5S1V6R000b09XRzY1RDJHTWpNbFBmYnVESnc?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOeTJGeHdYRHNtTVJNMnMxRTNUQ0I2dFRrUjRXM0cyMWlRZWluWjZMR0ZpLW50aTZfcFRLOEU5SlVLc2FFa0hHSGwzRlZfeWRJYTM4Y2tWLTFuNXljalFMSERfZDJ3LXlTZFRjb0tLbXpFVjRYcUJxOFZXaE5sVTZtOGFsaDFSRERrTVFjSERCb1kzVU1a",
+        "source": "google_news"
+    },
+    {
+        "title": "Anthropic begins public trading in major test for promise and risk of AI - ABC News - Breaking News, Latest News and Videos",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-11-19 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUHR5dHdaR1ZLSms0c0VBMk90dlY4MHNFSlhGT3ltWVJMelJhcGoxQ3Q5cFZsSDNLY3lRcVp1OEVPUU8ydFY3U1RUc1R2QzV3emVhQ0lhQl9OTUo3bllqeE5PaDBqVE9HWWxOVW5SSHVKQdIBd0FVX3lxTFBXYVMxTHdtTFVEemJoTWNEZEhGZnkwQ3pmTnQwSmFxWGVzM3dDcm1qRmkzbUJUb24zM24tQ19hNWJjd0hvTFZ6WUV0d2FaUlNJZFoxM05sNG1GM0hobzhzMEVuNWV3WEVUaXNOYjlvVm5KWWxCOENv?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBtUHR5dHdaR1ZLSms0c0VBMk90dlY4MHNFSlhGT3ltWVJMelJhcGoxQ3Q5cFZsSDNLY3lRcVp1OEVPUU8ydFY3U1RUc1R2QzV3emVhQ0lhQl9OTUo3bllqeE5PaDBqVE9HWWxOVW5SSHVKQdIBd0FVX3lxTFBXYVMxTHdtTFVEemJoTWNEZEhGZnkwQ3pm",
+        "source": "google_news"
+    },
+    {
+        "title": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance - Yahoo Finance",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-12-04 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJdzNzR25OX0ZaRHJya09N?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2h6WnlUMTRNbkktMkdkRXJNN3RUSFpGSGluYUYzVVRSMExNbzJSWEQxSmVuVlpVLXJoQmsyVGtleDlUd21JS2FtdEFuZURyVWxwQkpvdGl6cDdPb3ZCTHVoWmRNZFNGS0JPNVVJVlJsQURSMUJsTVJfNkwxSl9MNnlGU01nUXBTcUtEU1I3LTFzV3VJ",
+        "source": "google_news"
+    },
+    {
         "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do? - The Motley Fool",
         "action": "ADDITION",
         "status": "ANNOUNCED",
