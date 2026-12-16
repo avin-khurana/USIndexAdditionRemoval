@@ -1,5 +1,18 @@
 [
     {
+        "title": "SharkNinja, Inc.(NYSE: SN) added to S&P 500 Value - marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "SN"
+        ],
+        "date_announced": "2026-12-01 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeG1JdVBvWTV1TW90UWJYakFjOGdla3BGUlZzV3Joc0hXUVV6cndwYXVXTVNWdkxlNVRUazVJd0c1a2IyQW1EeDNwMm9QMy1GOXBVNDRkZ3A0YnkwaXRYMHhqSmc5d0RrOUdJNlZKT3hHSU5BcUN1aUVxdW5zNWpxOWhWc2p1TG1tN0ZxS2tyRmZMdW5kQlM0WW4zdUNYb0k?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQeG1JdVBvWTV1TW90UWJYakFjOGdla3BGUlZzV3Joc0hXUVV6cndwYXVXTVNWdkxlNVRUazVJd0c1a2IyQW1EeDNwMm9QMy1GOXBVNDRkZ3A0YnkwaXRYMHhqSmc5d0RrOUdJNlZKT3hHSU5BcUN1aUVxdW5zNWpxOWhWc2p1TG1tN0ZxS2tyRmZMdW5k",
+        "source": "google_news"
+    },
+    {
         "title": "The AES Corporation(NYSE: AES) dropped from S&P 500 Utilities (Industry Group) - marketscreener.com",
         "action": "REMOVAL",
         "status": "ANNOUNCED",
