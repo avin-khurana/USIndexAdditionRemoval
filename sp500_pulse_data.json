@@ -1,5 +1,18 @@
 [
     {
+        "title": "Will S&P 500 Removal Change Mosaic (MOS) Stock Narrative - Simply Wall St",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "MOS"
+        ],
+        "date_announced": "2026-12-19 11:11",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2IxVmdpVjlNQmM1bS0tQ3ZkbDJaSWYtWHZEdE5jV1Z3R3lZOVhzS0VDZXRSOU1fNG9iRGpGWkh5aEJhRFQ1YmpMRnJQZ29wTk14UVNBNC1tOVFITHpEcEd5Qmp5Y0hYclFhUF91dEJVWmY3eGpLdFlHcjQzZkNNSDg2c3MwemgzYkxrV0l1bnVSOUxXamd6bUN2YW1rT25saEtOaWUzb3p3bWZ5UG1JblRGZzNJblHSAbwBQVVfeXFMTVlQcEt2bU5mQ0ZMQ0hMRE45bG1jZ1FiSzBsXzRZUEZnR0F4WnZwUS1oOW5DNXdGTnptNmpYTXpBNjRaMm95bFdNOFM4SXhCcEp3SFpxMWtaZEk2ZlJPclpGWE8wMjlmMjNMNXhmSWhwb0NUMmo5aFJTUVg3cnQwTFBrNWVUVUljVV96Ry1ySUJmeGZZMUllQ2FqRXNXSG9pZWlPd3hoZ0VtLUJlX1BpTC1SV01zREdVU3BqTmI?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNc2IxVmdpVjlNQmM1bS0tQ3ZkbDJaSWYtWHZEdE5jV1Z3R3lZOVhzS0VDZXRSOU1fNG9iRGpGWkh5aEJhRFQ1YmpMRnJQZ29wTk14UVNBNC1tOVFITHpEcEd5Qmp5Y0hYclFhUF91dEJVWmY3eGpLdFlHcjQzZkNNSDg2c3MwemgzYkxrV0l1bnVSOUxX",
+        "source": "google_news"
+    },
+    {
         "title": "SharkNinja, Inc.(NYSE: SN) added to S&P 500 Value - marketscreener.com",
         "action": "ADDITION",
         "status": "ANNOUNCED",
