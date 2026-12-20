@@ -1,5 +1,29 @@
 [
     {
+        "title": "Bio-Techne Corporation(NasdaqGS: TECH) dropped from S&P 500 Equal Weighted - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "TECH"
+        ],
+        "date_announced": "2026-12-03 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRfUzM3SzBrbnFrZXRkcmQ0QTNIYm8wczNsaFBvLWxhZVN2bXZNUTlqU3l4V3llU1lubVBjTG90MUVUZ2FMdmswclRZbDFJUG0wWXlTa0d1RklNVVhTT1RBQkVMOFNiTmlHWEEzZ1N4aWtaQWxXWjM4RzdGU2o5U0hoeGFjUVpSSDBqZ09ncVlfa3ZjMy1LSGI4TFJWZnhrYy1oWWhEX2hNVmpLVEZqQ05qalJ2ZFlMUjhvT3dfYmpyaW8?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRfUzM3SzBrbnFrZXRkcmQ0QTNIYm8wczNsaFBvLWxhZVN2bXZNUTlqU3l4V3llU1lubVBjTG90MUVUZ2FMdmswclRZbDFJUG0wWXlTa0d1RklNVVhTT1RBQkVMOFNiTmlHWEEzZ1N4aWtaQWxXWjM4RzdGU2o5U0hoeGFjUVpSSDBqZ09ncVlfa3Zj",
+        "source": "google_news"
+    },
+    {
+        "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500 - Barron's",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-11-30 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVRKQVBuYmp5eUc2Slc3Q3NEWlNOVWcxNGg5aU5CbTAtMlFPZmZDb0JUV2FHS3lIWkxSYko2dFItVUNuQ1p5UVpEV1JRUzZMNHowa2FsdXpIYU5lbjVlUmgtSElzNFlrUS1TWGtUaXoyVGs0S2hTTWJ4bEZ6ZjlmYk9NQ3dZb09D?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVRKQVBuYmp5eUc2Slc3Q3NEWlNOVWcxNGg5aU5CbTAtMlFPZmZDb0JUV2FHS3lIWkxSYko2dFItVUNuQ1p5UVpEV1JRUzZMNHowa2FsdXpIYU5lbjVlUmgtSElzNFlrUS1TWGtUaXoyVGs0S2hTTWJ4bEZ6ZjlmYk9NQ3dZb09D?oc=5\" target=\"_",
+        "source": "google_news"
+    },
+    {
         "title": "Will S&P 500 Removal Change Mosaic (MOS) Stock Narrative - Simply Wall St",
         "action": "REMOVAL",
         "status": "ANNOUNCED",
