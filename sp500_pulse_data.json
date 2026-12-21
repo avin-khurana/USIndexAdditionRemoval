@@ -1,5 +1,92 @@
 [
     {
+        "title": "DS Smith plc(NYSE: SMDS) dropped from S&P 500 Equal Weighted - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "SMDS"
+        ],
+        "date_announced": "2026-12-08 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkgxR2RUNkZtZEoweE11MzAtdUVhQWhIVllpUUc2UHBjV2NHaGhhR3R6b0Q5cVR3dG9VQ21XOEIzTTRMWURsXzlEbnhpSVdQYTFnSGhZMnphd3pZM0VEN3NjdUdPT001VUJfV1IzZk5SOThkZks1NXJlbmpmNWFnaWJPcTRlTXNhQjEySW1rUXViUmNrSVc4QzBKVmJjRkc2LU1wWjdueWZ0MXA1cVphUw?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkgxR2RUNkZtZEoweE11MzAtdUVhQWhIVllpUUc2UHBjV2NHaGhhR3R6b0Q5cVR3dG9VQ21XOEIzTTRMWURsXzlEbnhpSVdQYTFnSGhZMnphd3pZM0VEN3NjdUdPT001VUJfV1IzZk5SOThkZks1NXJlbmpmNWFnaWJPcTRlTXNhQjEySW1rUXViUmNr",
+        "source": "google_news"
+    },
+    {
+        "title": "Alexandria Real Estate Equities, Inc.(NYSE: ARE) dropped from S&P 500 Value - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-12-21 00:43",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUlNRTgzRERQNU9lcV9RdFVQNlItTjdkVGR6RUhDNC1NT1Y4YnVENVNCUldRWE9OT3hpYU1iWkU5QkxUVFIxamxrbUZ5ZUtTaFo1NlVWeFRIUlBXNk9Dc19QbEROYVpTbzNxdUVBaW9qSW9IOWNYcEtiWDFrRUNCZUE0UzVEWVIzcUNyUWt5Qk95eHFod1hQTWNrZGdvN2IwcERkbW9JR0VxaXVsZnVYOVhTaHVlRGZuZ0RzalJKTVd1dw?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUlNRTgzRERQNU9lcV9RdFVQNlItTjdkVGR6RUhDNC1NT1Y4YnVENVNCUldRWE9OT3hpYU1iWkU5QkxUVFIxamxrbUZ5ZUtTaFo1NlVWeFRIUlBXNk9Dc19QbEROYVpTbzNxdUVBaW9qSW9IOWNYcEtiWDFrRUNCZUE0UzVEWVIzcUNyUWt5Qk95eHFo",
+        "source": "google_news"
+    },
+    {
+        "title": "The Mosaic Company(NYSE: MOS) dropped from S&P 500 Chemicals - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "MOS"
+        ],
+        "date_announced": "2026-12-21 00:28",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWENWU0Zib3JsZ1Z1Y3ZHNTFWbFRDNU5CR1QtRzdsR1l6LTZXWHpJb0pWYkQwbGx6UmxadVFwMmE1cGFfOW8wOU8zbVp6TlYxUFduWGV2TG1tYUdXYmNhdlFGZWY1dWhMUEJ2TmhCaWFxWE5nbmFTTFRBV0F5Sko0ZF9GQnJ0R3g5ZkRNNzYxUllQV0N6RU1OT2ViNGNBdTZVUEFVTDQ4bjFwUEtyNjdLVQ?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOWENWU0Zib3JsZ1Z1Y3ZHNTFWbFRDNU5CR1QtRzdsR1l6LTZXWHpJb0pWYkQwbGx6UmxadVFwMmE1cGFfOW8wOU8zbVp6TlYxUFduWGV2TG1tYUdXYmNhdlFGZWY1dWhMUEJ2TmhCaWFxWE5nbmFTTFRBV0F5Sko0ZF9GQnJ0R3g5ZkRNNzYxUllQV0N6",
+        "source": "google_news"
+    },
+    {
+        "title": "Rocket Companies to Join S&P 500 Index, Effective Before Market Open on December 4 - BigGo Finance",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [],
+        "date_announced": "2026-12-01 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TS0ZOWDZ0MlJNZ055SHhuaXV2SG1idk81S0ZBeFpvRVhMbjBrN01iQldQd3hzcWRreXI5a09HR2RGWXJEX2VxN1dSTjFPbGwyWkc5Q25IQXprQzR2cEUwTVEwYWNWTXR1TXMyMEViUlhDRm1jMnc?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5TS0ZOWDZ0MlJNZ055SHhuaXV2SG1idk81S0ZBeFpvRVhMbjBrN01iQldQd3hzcWRreXI5a09HR2RGWXJEX2VxN1dSTjFPbGwyWkc5Q25IQXprQzR2cEUwTVEwYWNWTXR1TXMyMEViUlhDRm1jMnc?oc=5\" target=\"_blank\">Rocket Companies t",
+        "source": "google_news"
+    },
+    {
+        "title": "Roivant Sciences Ltd.(NasdaqGS: ROIV) added to S&P 500 Equal Weighted - marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "ROIV"
+        ],
+        "date_announced": "2026-12-21 01:48",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXFXMnByX2FtNXZvM3lFRXNYUTNidWpCVVl1UDluUV9EbnlBQmpLRVZxRHFVTldVUThtbE5MbFpqQWN2R2ZfX0VnRnkwS1dGakJLNlZwMzQ2bUc3UkRxMUtHbzdHRW41Q2RySVlrMWpCX1RQRXppd1dta0o1Y2tURkxwTkNMQ2h1SkZoNWNjUE5OQnFtQjFkaXFjOFVheHo3Z1BnUUZDRkZkRGoycEcyeXk3cDBlWjA5Y3Aw?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXFXMnByX2FtNXZvM3lFRXNYUTNidWpCVVl1UDluUV9EbnlBQmpLRVZxRHFVTldVUThtbE5MbFpqQWN2R2ZfX0VnRnkwS1dGakJLNlZwMzQ2bUc3UkRxMUtHbzdHRW41Q2RySVlrMWpCX1RQRXppd1dta0o1Y2tURkxwTkNMQ2h1SkZoNWNjUE5OQnFt",
+        "source": "google_news"
+    },
+    {
+        "title": "Roivant Sciences Ltd.(NasdaqGS:ROIV) added to S&P 500 Ex-Financials, Real Estate, Utilities and Transportation Index - www.marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "ROIV"
+        ],
+        "date_announced": "2026-12-21 00:48",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPXzZwWV9qc0FCVTZGSWw0WDIyTlpZN1RuVmdXbkZOMmpMXzBtTGYxTUR2Qk0zZUV2RG5Ec0J2dmpJS0hnZ0piMWJJM2g5YWJxT25aNUxLNERiMnJLRFBJWWN3Y3JLMjFRWXhpZk0xVm1qeTdWQ3NKS09UUjlzVzhkS2x6QjR3T3p4TF9McEtvTEZwemJucjN0X09meGFlMjJOdkZZcmt0Vk5vVGFoOWJ0VUhzaDNiVm9YZlpGM0VMZXRRbzB0NUdxSUROVU1lUVNNbExhTUF4ZVp6WTR6U0JWLWMteVZZQjVWTHJSLV8xTHZjQU40dXpEanJuSzlMXzRQZ2FZOGZRaG1XTjcxa2pMSElmUGtqLWE5eC1mTVhTMDF0VlNybDBiOGh0OVd1MXFjSVRkYVhhaVgzS0g2NDJOaUVFdVZhclRLeVlaanpTRGNQbnZ2WnVNSG8tYzVKZmZz?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxPXzZwWV9qc0FCVTZGSWw0WDIyTlpZN1RuVmdXbkZOMmpMXzBtTGYxTUR2Qk0zZUV2RG5Ec0J2dmpJS0hnZ0piMWJJM2g5YWJxT25aNUxLNERiMnJLRFBJWWN3Y3JLMjFRWXhpZk0xVm1qeTdWQ3NKS09UUjlzVzhkS2x6QjR3T3p4TF9McEtvTEZwemJu",
+        "source": "google_news"
+    },
+    {
+        "title": "Cheniere Energy, Inc.(NYSE: LNG) added to S&P 500 - marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "LNG"
+        ],
+        "date_announced": "2026-12-21 00:42",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1RjVHFlYkFZellTZG11M0hnZW04ZVBra2JjRFYzSjJZd0IxTTh1Q0pwNExzMy1DbFE4UC1RSWhJUldBVUFsS1lkXy1SQVZkc3pmQUE1bE5IS2IzT1ViN0h4YU9HS09PaWtPeTBibTVqX0FGdXZQeTdMNUlXVl9DTVd5MFlyb182QzZQRzB4VTRGdlNyLU82ZGcxbThPZ1k?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1RjVHFlYkFZellTZG11M0hnZW04ZVBra2JjRFYzSjJZd0IxTTh1Q0pwNExzMy1DbFE4UC1RSWhJUldBVUFsS1lkXy1SQVZkc3pmQUE1bE5IS2IzT1ViN0h4YU9HS09PaWtPeTBibTVqX0FGdXZQeTdMNUlXVl9DTVd5MFlyb182QzZQRzB4VTRGdlNy",
+        "source": "google_news"
+    },
+    {
         "title": "Bio-Techne Corporation(NasdaqGS: TECH) dropped from S&P 500 Equal Weighted - marketscreener.com",
         "action": "REMOVAL",
         "status": "ANNOUNCED",
