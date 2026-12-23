@@ -1,5 +1,31 @@
 [
     {
+        "title": "The Mosaic Company(NYSE: MOS) dropped from S&P 500 Equal Weighted - marketscreener.com",
+        "action": "REMOVAL",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "MOS"
+        ],
+        "date_announced": "2026-12-21 00:53",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb201R3dkM0xkRlJoN2NBS1lwbzczVjZRTk51T1JraGJsd3ExM3RuUnUtSDJRUTNxdmhuMG8tdWlnMlhBSnpKZzBpMHl2RTVieGRmeDM5bENGT3NvMTNqMjdCbzZ2VnpDUHZfaGFoOFFMRElvdHBYRG5BS1pnWFN2NVM1TW1zaHR3TGN0aDIxRl9CUFAta2xnd2Y1dzY0cnFZbDdzczlCM1ZnOGRkdEhtalQxMWNXM2s?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQb201R3dkM0xkRlJoN2NBS1lwbzczVjZRTk51T1JraGJsd3ExM3RuUnUtSDJRUTNxdmhuMG8tdWlnMlhBSnpKZzBpMHl2RTVieGRmeDM5bENGT3NvMTNqMjdCbzZ2VnpDUHZfaGFoOFFMRElvdHBYRG5BS1pnWFN2NVM1TW1zaHR3TGN0aDIxRl9CUFAt",
+        "source": "google_news"
+    },
+    {
+        "title": "Rocket Companies, Inc.(NYSE: RKT) added to S&P 500 Financial Services - marketscreener.com",
+        "action": "ADDITION",
+        "status": "ANNOUNCED",
+        "tickers": [
+            "RKT"
+        ],
+        "date_announced": "2026-12-03 08:00",
+        "effective_date": "TBC \u2014 see article",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVzT19FVkpaOC0wMk1rNnJaV25tZks1TS1TZjgwLVhNSEtGTHBRUXVVckJYdG1RcnFDNWF3c2UzU0t3bVpCYTFWN1NLOUNVdHpQU2ZZSi1LN1UwcnIxTG5FRFFfSjZ5ME9UNlZkcExOZW9ib2ZVOHZYVmYyYUFqY1BWdU5jd1FWbmZsMTNQOWhnU1BQUVVFMGdpY0h6Z0p4T1JBSkQ0YmstZU81VU9iNl9abGhLc1E2Y0E?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVzT19FVkpaOC0wMk1rNnJaV25tZks1TS1TZjgwLVhNSEtGTHBRUXVVckJYdG1RcnFDNWF3c2UzU0t3bVpCYTFWN1NLOUNVdHpQU2ZZSi1LN1UwcnIxTG5FRFFfSjZ5ME9UNlZkcExOZW9ib2ZVOHZYVmYyYUFqY1BWdU5jd1FWbmZsMTNQOWhnU1BQ",
+        "source": "google_news"
+    },
+    {
         "title": "Alexandria Real Estate Equities, Inc.(NYSE: ARE) dropped from S&P 500 - marketscreener.com",
         "action": "REMOVAL",
         "status": "ANNOUNCED",
